@@ -1,0 +1,16 @@
+{
+   "name": "web",
+   "private": true,
+   "devDependencies": {
+      "@types/bun": "latest"
+   },
+   "peerDependencies": {
+      "typescript": "^5"
+   },
+   "scripts": {
+      "dev": "next dev"
+   },
+   "dependencies": {
+      "next": "14"
+   }
+}
